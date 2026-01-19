@@ -1,0 +1,31 @@
+taskId,projectId,categoryId,urgencyLevel,plannedStart,plannedEnd,description
+TASK001,PROJ001,QUALITY_ASSURANCE,4,18-12-2025,30-12-2025,Install motion sensors in Batcave
+TASK002,PROJ001,QUALITY_ASSURANCE,5,19-12-2025,02-01-2026,Implement facial recognition for intruders
+TASK003,PROJ001,QUALITY_ASSURANCE,3,20-12-2025,01-01-2026,Test alarm response system
+TASK004,PROJ002,FRONTEND_DEVELOPMENT,2,18-12-2025,29-12-2025,Design aerodynamic interface for Batarang tracking
+TASK005,PROJ002,BACKEND_DEVELOPMENT,4,21-12-2025,04-01-2026,Integrate GPS microchip into Batarang prototypes
+TASK006,PROJ002,FULLSTACK_DEVELOPMENT,3,22-12-2025,05-01-2026,Develop mobile tracking dashboard
+TASK007,PROJ003,BACKEND_DEVELOPMENT,5,18-12-2025,01-01-2026,Implement natural language processing for Wayne AI
+TASK008,PROJ003,INFRASTRUCTURE,4,19-12-2025,02-01-2026,Train AI with Alfred’s voice dataset
+TASK009,PROJ003,FRONTEND_DEVELOPMENT,3,20-12-2025,03-01-2026,Deploy AI assistant on Batmobile console
+TASK010,PROJ004,BACKEND_DEVELOPMENT,4,18-12-2025,31-12-2025,Collect Gotham City crime data feeds
+TASK011,PROJ004,FULLSTACK_DEVELOPMENT,5,19-12-2025,03-01-2026,Create anomaly detection algorithm
+TASK012,PROJ004,FRONTEND_DEVELOPMENT,3,21-12-2025,04-01-2026,Develop visualization dashboard for crime trends
+TASK013,PROJ004,INFRASTRUCTURE,4,22-12-2025,05-01-2026,Test alert system with Gotham PD network
+TASK014,PROJ001,INFRASTRUCTURE,5,23-12-2025,04-01-2026,Calibrate infrared cameras
+TASK015,PROJ002,BACKEND_DEVELOPMENT,3,24-12-2025,06-01-2026,Optimize battery consumption on tracking device
+TASK016,PROJ001,QUALITY_ASSURANCE,1,25-12-2025,05-01-2026,Verify Batcave security protocols
+TASK017,PROJ001,QUALITY_ASSURANCE,1,26-12-2025,06-01-2026,Conduct intrusion detection tests
+TASK018,PROJ001,QUALITY_ASSURANCE,1,27-12-2025,07-01-2026,Review alarm response logs
+TASK019,PROJ001,QUALITY_ASSURANCE,1,28-12-2025,08-01-2026,Simulate emergency evacuation scenarios
+TASK020,PROJ001,QUALITY_ASSURANCE,1,25-12-2025,06-01-2026,Test Batarang tracking accuracy
+TASK021,PROJ001,QUALITY_ASSURANCE,1,26-12-2025,07-01-2026,Validate GPS microchip data transmission
+TASK022,PROJ001,QUALITY_ASSURANCE,1,27-12-2025,08-01-2026,Conduct battery consumption stress tests
+TASK023,PROJ004,QUALITY_ASSURANCE,1,28-12-2025,09-01-2026,Check mobile dashboard performance
+TASK024,PROJ001,QUALITY_ASSURANCE,1,25-12-2025,05-01-2026,Verify AI assistant response accuracy
+TASK025,PROJ001,QUALITY_ASSURANCE,1,26-12-2025,06-01-2026,Test voice dataset integration
+TASK026,PROJ001,QUALITY_ASSURANCE,1,27-12-2025,07-01-2026,Validate natural language processing outputs
+TASK027,PROJ001,QUALITY_ASSURANCE,1,28-12-2025,08-01-2026,Run system stress tests on AI module
+TASK028,PROJ001,QUALITY_ASSURANCE,1,25-12-2025,06-01-2026,Check Gotham crime data consistency
+TASK029,PROJ001,QUALITY_ASSURANCE,1,26-12-2025,07-01-2026,Validate anomaly detection algorithm results
+TASK030,PROJ001,QUALITY_ASSURANCE,1,27-12-2025,08-01-2026,Test visualization dashboard for accuracy

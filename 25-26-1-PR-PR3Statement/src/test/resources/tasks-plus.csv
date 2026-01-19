@@ -1,0 +1,6 @@
+taskId,projectId,categoryId,urgencyLevel,plannedStart,plannedEnd,description
+TASK001,PROJ001,BACKEND_DEVELOPMENT,4,18-12-2025,30-12-2025,Install motion sensors in Batcave
+TASK002,PROJ001,BACKEND_DEVELOPMENT,5,19-12-2025,02-01-2026,Implement facial recognition for intruders
+TASK003,PROJ001,BACKEND_DEVELOPMENT,3,20-12-2025,01-01-2026,Test alarm response system
+TASK004,PROJ001,BACKEND_DEVELOPMENT,2,18-12-2025,29-12-2025,Design aerodynamic interface for Batarang tracking
+TASK005,PROJ001,BACKEND_DEVELOPMENT,2,18-12-2025,29-12-2025,Advanced design aerodynamic interface for Batarang tracking

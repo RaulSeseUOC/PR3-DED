@@ -1,0 +1,6 @@
+departmentId,name,coordinatorId
+WEB,Web Development Department,COORD1
+CYBER_SECURITY,Cyber Security Department,COORD2
+MOBILE_APP, Mobile Applications Department,COORD3
+HELP_DESK, Help Desk Department,COORD4
+QA, Testing Department,COORD5

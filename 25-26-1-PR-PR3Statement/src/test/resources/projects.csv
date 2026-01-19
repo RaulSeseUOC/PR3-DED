@@ -1,0 +1,8 @@
+projectId,name,clientId,departmentId
+PROJ001,Batcave Security System,CLI002,QA
+PROJ002,Batarang Tracking App,CLI004,WEB
+PROJ003,Wayne AI Assistant,CLI002,MOBILE_APP
+PROJ004,Gotham Crime Analyzer,CLI004,CYBER_SECURITY
+PROJ005,Batmobile Diagnostics,CLI002,WEB
+PROJ006,Arkham Prison Management,CLI004,MOBILE_APP
+PROJ007,Detective Case Logger,CLI002,CYBER_SECURITY
